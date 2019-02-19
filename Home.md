@@ -1,3 +1,9 @@
+# Modules
+* [Folders](#folders)
+* [Custom Buttons](#custom-buttons)
+* [Code Fold](#code-fold)
+* [Log Filtering](#log-filtering)
+
 # Folders
 This module allows the user to make folders to save their code in to keep some order in chaos.
 Automatically calls [`enable_folders`](#enable_folders) when called
