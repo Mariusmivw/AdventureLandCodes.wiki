@@ -1,1 +1,1 @@
-# Folders
+`enable_folders()`
